@@ -214,9 +214,9 @@ export function Process() {
                                         />
                                     </div>
                                 )}
-                                <div className="mt-8 flex justify-between">
-                                    <Button variant="ghost" onClick={handleBack} className="text-gray-400 hover:text-white">Back</Button>
-                                    <Button onClick={handleNext} disabled={!formData.legalArea} className="bg-gold text-navy-dark hover:bg-yellow-500 font-bold px-8 h-12 text-lg rounded-tl-xl rounded-br-xl rounded-tr-none rounded-bl-none">
+                                <div className="mt-8 flex flex-col-reverse md:flex-row justify-between gap-4">
+                                    <Button variant="ghost" onClick={handleBack} className="text-gray-400 hover:text-white mb-2 md:mb-0">Back</Button>
+                                    <Button onClick={handleNext} disabled={!formData.legalArea} className="bg-gold text-navy-dark hover:bg-yellow-500 font-bold w-full md:w-auto px-8 h-12 text-lg rounded-tl-xl rounded-br-xl rounded-tr-none rounded-bl-none">
                                         Continue <ChevronRight className="ml-2 w-5 h-5" />
                                     </Button>
                                 </div>
@@ -282,9 +282,9 @@ export function Process() {
                                     </div>
                                 </div>
 
-                                <div className="mt-8 flex justify-between">
-                                    <Button variant="ghost" onClick={handleBack} className="text-gray-400 hover:text-white">Back</Button>
-                                    <Button onClick={handleNext} disabled={!formData.caseSummary || !formData.hasDocuments || !formData.urgency} className="bg-gold text-navy-dark hover:bg-yellow-500 font-bold px-8 h-12 text-lg rounded-tl-xl rounded-br-xl rounded-tr-none rounded-bl-none">
+                                <div className="mt-8 flex flex-col-reverse md:flex-row justify-between gap-4">
+                                    <Button variant="ghost" onClick={handleBack} className="text-gray-400 hover:text-white mb-2 md:mb-0">Back</Button>
+                                    <Button onClick={handleNext} disabled={!formData.caseSummary || !formData.hasDocuments || !formData.urgency} className="bg-gold text-navy-dark hover:bg-yellow-500 font-bold w-full md:w-auto px-8 h-12 text-lg rounded-tl-xl rounded-br-xl rounded-tr-none rounded-bl-none">
                                         Continue <ChevronRight className="ml-2 w-5 h-5" />
                                     </Button>
                                 </div>
@@ -336,8 +336,8 @@ export function Process() {
                                     </div>
                                 </div>
 
-                                <div className="mt-8 flex justify-between">
-                                    <Button variant="ghost" onClick={handleBack} className="text-gray-400 hover:text-white">Back</Button>
+                                <div className="mt-8 flex flex-col-reverse md:flex-row justify-between gap-4">
+                                    <Button variant="ghost" onClick={handleBack} className="text-gray-400 hover:text-white mb-2 md:mb-0">Back</Button>
                                     <Button onClick={handleNext} disabled={!formData.fullName || !formData.email || !formData.whatsapp || !formData.consultationMethod} className="bg-gold text-navy-dark hover:bg-yellow-500 font-bold w-full md:w-auto px-8 h-12 text-lg rounded-tl-xl rounded-br-xl rounded-tr-none rounded-bl-none shadow-lg">
                                         Submit Consultation Request
                                     </Button>

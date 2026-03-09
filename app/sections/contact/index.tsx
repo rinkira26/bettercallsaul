@@ -14,7 +14,7 @@ export function Contact() {
                     src="/images/saul-contact.jpg"
                     alt="Background Contact"
                     fill
-                    className="object-cover object-center translate-x-32 md:translate-x-128"
+                    className="object-cover object-center md:translate-x-32 lg:translate-x-128"
                     priority
                 />
             </div>

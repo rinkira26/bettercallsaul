@@ -43,7 +43,7 @@ export function Footer() {
                     </div>
 
                     {/* Quick Link & Legal */}
-                    <div className="md:col-span-2 grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div className="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
                         {/* Quick Links */}
                         <div>
                             <h4 className="font-bold text-lg mb-6 bbh-hegarty-regular uppercase tracking-wider text-gold">Quick Links</h4>
@@ -62,20 +62,20 @@ export function Footer() {
                         </div>
 
                         {/* Contact Info */}
-                        <div>
+                        <div className="min-w-0">
                             <h4 className="font-bold text-lg mb-6 bbh-hegarty-regular uppercase tracking-wider text-gold">Contact</h4>
                             <ul className="space-y-4">
                                 <li>
-                                    <div className="flex items-center gap-3 text-white/70 group">
-                                        <Mail className="w-5 h-5 text-gold group-hover:text-white transition-colors" />
-                                        <a href="mailto:consultation@bettercallsaul.co" className="text-sm hover:text-gold transition-colors">
+                                    <div className="flex items-center gap-3 text-white/70 group min-w-0">
+                                        <Mail className="w-5 h-5 text-gold group-hover:text-white transition-colors shrink-0" />
+                                        <a href="mailto:consultation@bettercallsaul.co" className="text-sm hover:text-gold transition-colors break-all">
                                             consultation@bettercallsaul.co
                                         </a>
                                     </div>
                                 </li>
                                 <li>
                                     <div className="flex items-center gap-3 text-white/70 group">
-                                        <Phone className="w-5 h-5 text-gold group-hover:text-white transition-colors" />
+                                        <Phone className="w-5 h-5 text-gold group-hover:text-white transition-colors shrink-0" />
                                         <a href="tel:+15051234567" className="text-sm hover:text-gold transition-colors">
                                             +1 505 123 4567
                                         </a>
@@ -83,7 +83,7 @@ export function Footer() {
                                 </li>
                                 <li>
                                     <div className="flex items-center gap-3 text-white/70">
-                                        <MapPin className="w-5 h-5 text-gold" />
+                                        <MapPin className="w-5 h-5 text-gold shrink-0" />
                                         <span className="text-sm">
                                             Albuquerque, New Mexico
                                         </span>

@@ -13,9 +13,9 @@ export function Hero() {
                     src="/images/heros.jpg"
                     alt="Background Hero"
                     fill
-                    // Mobile: Center position, shifted right 32 (user edit)
+                    // Mobile: Center position, shifted slightly right
                     // Desktop (lg): Right aligned (100% center), shifted right 128
-                    className="object-cover object-center translate-x-32 lg:object-[100%_center] lg:translate-x-128"
+                    className="object-cover object-center md:translate-x-32 lg:object-[100%_center] lg:translate-x-128"
                     priority
                 />
             </div>
@@ -30,10 +30,10 @@ export function Hero() {
                     <div className="text-white max-w-12xl">
                         <MotionWrapper delay={0.2}>
                             <h1 className="leading-none mb-6 bbh-hegarty-regular uppercase tracking-tight drop-shadow-lg">
-                                <span className="text-5xl md:text-6xl lg:text-7xl block mb-2 text-white">Got problems?</span>
-                                <span className="text-6xl md:text-7xl lg:text-9xl block text-gold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600 whitespace-nowrap">
+                                <span className="text-4xl md:text-6xl lg:text-7xl block mb-2 text-white">Got problems?</span>
+                                <span className="text-5xl sm:text-6xl md:text-7xl lg:text-9xl block text-gold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600 sm:whitespace-nowrap break-words">
                                     Better
-                                    <br />
+                                    <br className="hidden sm:block" />
                                     call Saul!
                                 </span>
                             </h1>
